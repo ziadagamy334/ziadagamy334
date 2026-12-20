@@ -1,7 +1,7 @@
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/pulsar-header-dark.svg">
-  <img alt="Ziad Agamy — Building AI agents that say &quot;How can I help?&quot; so humans don't have to. Ridgeline of 43 contributions over the last 12 months, one ridge per month." src="./assets/pulsar-header-light.svg" width="100%">
+  <img alt="Hi, I'm Ziad Agamy — Building AI agents that say &quot;How can I help?&quot; so humans don't have to. Ridgeline of 43 contributions over the last 12 months, one ridge per month." src="./assets/pulsar-header-light.svg" width="100%">
 </picture>
 </p>
 
